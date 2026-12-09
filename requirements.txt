@@ -1,0 +1,8 @@
+
+streamlit
+pandas
+pypdf
+scikit-learn
+requests
+networkx
+pyvis

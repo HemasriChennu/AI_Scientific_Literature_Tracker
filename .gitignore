@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+outputs/
+*.pdf
+AI_Scientific_Literature_Tracker_Submission/
